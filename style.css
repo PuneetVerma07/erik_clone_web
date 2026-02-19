@@ -1,0 +1,450 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+html {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+main {
+  width: 100%;
+  padding: 1.5rem;
+  padding-top: 3.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2em;
+}
+main .hero_text {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+main .hero_text img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main .hero_text .text {
+  display: flex;
+  justify-content: space-between;
+  font-family: monospace;
+}
+main .hero_text .text p {
+  text-transform: uppercase;
+}
+main .image_text {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+main .image_text .top {
+  width: 100%;
+  aspect-ratio: 1/1;
+}
+main .image_text .top img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main .image_text .bottom {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+main .image_text .bottom h1 {
+  font-size: 2.7em;
+  font-weight: 400;
+  line-height: 1;
+  text-transform: uppercase;
+}
+main .image_text .bottom p {
+  font-size: 1.4em;
+  font-family: monospace;
+  font-weight: 200;
+  line-height: 1.5;
+  opacity: 0.7;
+}
+main .image_text .bottom .services {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+main .image_text .bottom .services .service {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+main .image_text .bottom .services .service p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-size: 1.5em;
+  font-weight: 300;
+  opacity: 1;
+  text-transform: uppercase;
+}
+main .verticle_text {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+main .verticle_text .top {
+  width: 100%;
+  aspect-ratio: 1/1;
+}
+main .verticle_text .top img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main .verticle_text .bottom {
+  width: 100%;
+  display: flex;
+  gap: 1.4em;
+}
+main .verticle_text .bottom p {
+  writing-mode: vertical-rl;
+  padding-top: 0.5em;
+  text-transform: uppercase;
+}
+main .verticle_text .bottom .text h1 {
+  font-size: 2.6em;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+main .verticle_text .bottom .text p {
+  writing-mode: initial;
+  font-size: 1.2em;
+  font-weight: 300;
+  text-transform: initial;
+  opacity: 0.6;
+}
+main .services_view {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+}
+main .services_view .top {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+main .services_view .top h1 {
+  font-size: 2.2em;
+  font-weight: 400;
+}
+main .services_view .top .services {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+}
+main .services_view .top .services .service {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+main .services_view .top .services .service h3 {
+  font-size: 1.2em;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+main .services_view .top .services .service p {
+  opacity: 0.7;
+}
+main .services_view .top .services .service .reference {
+  width: 100%;
+  display: flex;
+  gap: 1em;
+}
+main .services_view .top .services .service .reference button {
+  background-color: black;
+  color: white;
+  border-radius: 50%;
+  padding: 0.4em;
+}
+main .services_view .top .services .service .reference p {
+  font-size: 1em;
+  text-transform: uppercase;
+}
+main .services_view .bottom {
+  width: 100%;
+}
+main .services_view .bottom img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main .grid_images {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+main .grid_images .grid_item {
+  width: 100%;
+}
+main .grid_images .grid_item img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main .grid_images .grid_item .image-b {
+  display: none;
+}
+main .grid_images .grid_item .image-d {
+  display: none;
+}
+main .grid_images .grid_item .text {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  justify-content: space-between;
+}
+main .grid_images .grid_item .text h2 {
+  font-size: 3em;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+main .grid_images .grid_item .text p {
+  font-size: 1.2em;
+}
+main .grid_images .grid_item .text .inner_text {
+  display: flex;
+  align-items: center;
+  gap: 1.6em;
+}
+main .grid_images .grid_item .text .inner_text button {
+  background-color: black;
+  color: white;
+  border-radius: 50%;
+  padding: 0.5em;
+}
+main .client_text {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+}
+main .client_text h1 {
+  font-size: 5em;
+  font-weight: 400;
+  width: 100%;
+}
+main .client_text .clients {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+main .client_text .clients .client {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+main .client_text .clients .client p {
+  font-size: 1.2em;
+  text-transform: uppercase;
+}
+main .client_text .clients .client h3 {
+  font-size: 2em;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+footer {
+  width: 100%;
+  max-height: 100vh;
+  aspect-ratio: 1/1;
+  background-color: #222;
+  color: #ccc;
+  display: flex;
+}
+footer .bottom_text {
+  width: 100%;
+  padding: 2em;
+  display: flex;
+  gap: 1em;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+footer .bottom_text img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+footer .bottom_text h1 {
+  font-size: 2em;
+  font-weight: 400;
+  text-transform: uppercase;
+  text-align: center;
+}
+footer .bottom_text button {
+  padding: 0.5em;
+  width: -moz-fit-content;
+  width: fit-content;
+  border-radius: 0.8em;
+  border: none;
+}
+
+@media (min-width: 1024px) {
+  main {
+    padding: 4em;
+    padding-top: 5em;
+    gap: 3em;
+  }
+  main .image_text {
+    flex-direction: row-reverse;
+    gap: 4em;
+  }
+  main .image_text .bottom h1 {
+    padding-top: 0.6em;
+    font-size: 5em;
+  }
+  main .image_text .bottom p {
+    font-size: 2em;
+  }
+  main .image_text .bottom .services {
+    margin-top: auto;
+  }
+  main .verticle_text {
+    width: 100%;
+    flex-direction: row;
+    gap: 3em;
+  }
+  main .verticle_text .top {
+    width: 30%;
+  }
+  main .verticle_text .bottom {
+    width: 70%;
+    flex-direction: row-reverse;
+  }
+  main .verticle_text .bottom .text {
+    display: flex;
+    flex-direction: column;
+  }
+  main .verticle_text .bottom .text h1 {
+    font-size: 6em;
+  }
+  main .verticle_text .bottom .text p {
+    font-size: 1.4em;
+    margin-top: auto;
+    width: 70%;
+  }
+  main .services_view {
+    flex-direction: row;
+    gap: 2em;
+    width: 100%;
+  }
+  main .services_view .top {
+    width: 50%;
+    padding-top: 1em;
+  }
+  main .services_view .top h1 {
+    font-size: 7em;
+  }
+  main .services_view .top .services {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  main .services_view .top .services .service {
+    width: 45%;
+  }
+  main .services_view .bottom {
+    width: 50%;
+  }
+  main .services_view .bottom img {
+    width: 100%;
+    height: 100%;
+  }
+  main .grid_images {
+    display: grid;
+    gap: 2em;
+    grid-template-areas: "a b c" "f e d";
+  }
+  main .grid_images .grid_item .image-b {
+    display: block;
+  }
+  main .grid_images .grid_item .image-d {
+    display: block;
+  }
+  main .grid_images .grid_item .text {
+    display: flex;
+    justify-content: space-between;
+  }
+  main .grid_images .grid_item .text h2 {
+    font-size: 4em;
+  }
+  main .grid_images .grid_item .text p {
+    width: 70%;
+  }
+  main .grid_images .grid_item .text .inner_text {
+    margin-top: 10rem;
+  }
+  main .grid_images .image-a {
+    grid-area: a;
+  }
+  main .grid_images .image-b {
+    grid-area: b;
+  }
+  main .grid_images .image-c {
+    grid-area: c;
+  }
+  main .grid_images .image-d {
+    grid-area: d;
+  }
+  main .grid_images .text-one {
+    grid-area: e;
+  }
+  main .grid_images .text-two {
+    grid-area: f;
+  }
+  main .client_text {
+    width: 60%;
+    text-align: right;
+    display: flex;
+    justify-content: flex-end;
+    margin-left: auto;
+  }
+  main .client_text h1 {
+    font-size: 6em;
+  }
+  main .client_text .clients {
+    width: 100%;
+    flex-direction: column;
+    align-content: flex-end;
+    gap: 2em;
+  }
+  main .client_text .clients .client {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  main .client_text .clients .client .left {
+    display: flex;
+    align-items: center;
+    gap: 2em;
+  }
+  footer .bottom_text h1 {
+    font-size: 4em;
+    width: 70%;
+  }
+}/*# sourceMappingURL=style.css.map */
